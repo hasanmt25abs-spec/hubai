@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="mainHtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habbuşalpha Systems | Global AI Infrastructure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;400;700;900&family=Outfit:wght@100;400;900&display=swap');
+        
+        :root { --gold: #3b82f6; --deep-dark: #05070a; }
+        body { font-family: 'Cairo', sans-serif; background-color: var(--deep-dark); color: #e5e7eb; line-height: 1.6; margin: 0; }
+        .en { font-family: 'Outfit', sans-serif; }
+        
+        /* Corporate Animation & Depth */
+        .hero-gradient { background: radial-gradient(circle at 50% 50%, rgba(59, 130, 246, 0.08) 0%, transparent 100%); }
+        .text-glow { background: linear-gradient(180deg, #ffffff 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 0 10px rgba(59, 130, 246, 0.2)); }
+        
+        .enterprise-card { background: linear-gradient(145deg, rgba(255,255,255,0.03) 0%, rgba(255,255,255,0.01) 100%); border: 1px solid rgba(255,255,255,0.05); border-radius: 20px; transition: 0.5s; }
+        .enterprise-card:hover { border-color: var(--gold); transform: scale(1.02); background: rgba(59, 130, 246, 0.02); }
+
+        .btn-corporate { background: #ffffff; color: #000000; border-radius: 4px; transition: 0.4s; font-weight: 900; }
+        .btn-corporate:hover { background: var(--gold); color: #ffffff; box-shadow: 0 0 40px rgba(59, 130, 246, 0.4); }
+
+        .section-tag { font-size: 0.7rem; letter-spacing: 0.5em; text-transform: uppercase; color: var(--gold); font-weight: 900; margin-bottom: 1rem; display: block; }
+        
+        .wa-floating { position: fixed; bottom: 40px; left: 40px; z-index: 1000; background: #25d366; width: 60px; height: 60px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.5); transition: 0.3s; }
+        .wa-floating:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/905016640020" target="_blank" class="wa-floating">
+        <i class="fa-brands fa-whatsapp text-white"></i>
+    </a>
+
+    <nav class="fixed w-full z-50 px-12 py-8 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-[1600px] mx-auto flex justify-between items-center flex-row-reverse">
+            <div class="text-2xl font-black en tracking-[0.2em]">HABBUŞALPHA <span class="text-blue-500">SYSTEMS</span></div>
+            <div class="hidden lg:flex items-center gap-12 flex-row-reverse text-[10px] font-black tracking-widest opacity-60">
+                <a href="#vision" class="hover:text-blue-500">الرؤية الاستراتيجية</a>
+                <a href="#ecosystem" class="hover:text-blue-500">النظام البيئي</a>
+                <a href="#security" class="hover:text-blue-500">بروتوكول الأمان</a>
+                <div class="h-4 w-px bg-white/20"></div>
+                <button onclick="changeLang('en')" class="en hover:text-white transition">EN</button>
+                <button onclick="changeLang('ar')" class="hover:text-white transition">AR</button>
+            </div>
+            <a href="tel:905016640020" class="btn-corporate px-8 py-3 text-xs en">+90 501 664 00 20</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 relative hero-gradient pt-32">
+        <div class="max-w-6xl text-center">
+            <span class="section-tag">Enterprise AI Solutions 2026</span>
+            <h1 id="heroH" class="text-glow text-5xl md:text-[100px] font-black leading-none mb-12 tracking-tight">
+                هندسة النمو <br>بذكاء اصطناعي سيادي
+            </h1>
+            <p id="heroP" class="text-gray-500 text-xl md:text-3xl max-w-4xl mx-auto mb-20 font-light leading-relaxed">
+                نحن لا نصمم برامج؛ نحن نقوم بهيكلة مؤسساتك رقمياً عبر أنظمة "Alpha-Flow" المستقلة التي تدير المبيعات، العمليات، والتوسع العالمي دون تدخل بشري.
+            </p>
+            <div class="flex flex-col md:flex-row gap-8 justify-center">
+                <a href="https://wa.me/905016640020" class="btn-corporate px-20 py-6 text-xl uppercase">طلب عرض مؤسسي</a>
+                <div class="px-20 py-6 border border-white/10 text-xl font-black uppercase cursor-pointer hover:bg-white/5 transition">الملف التعريفي للشركة</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="py-40 px-8">
+        <div class="max-w-[1400px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="enterprise-card p-10">
+                    <span class="en text-blue-500 font-black text-4xl opacity-20">01</span>
+                    <h3 class="text-xl font-black my-6">التفوق الهيكلي الفريد</h3>
+                    <p class="text-gray-500 text-sm">خوارزميات "Habbuş-Logic" المدمجة توفر ميزة تنافسية لا يمكن للمنافسين الوصول إليها أو تكرارها.</p>
+                </div>
+                <div class="enterprise-card p-10">
+                    <span class="en text-blue-500 font-black text-4xl opacity-20">02</span>
+                    <h3 class="text-xl font-black my-6">الملكية التشغيلية الكاملة</h3>
+                    <p class="text-gray-500 text-sm">نحن نتحمل المسؤولية الكاملة عن البنية التحتية، مما يسمح لقيادتكم بالتركيز على الرؤية الاستراتيجية فقط.</p>
+                </div>
+                <div class="enterprise-card p-10">
+                    <span class="en text-blue-500 font-black text-4xl opacity-20">03</span>
+                    <h3 class="text-xl font-black my-6">بروتوكول حماية الأصول</h3>
+                    <p class="text-gray-500 text-sm">أنظمتنا مصممة لضمان العائد على الاستثمار (ROI) بضمانات تشغيلية صفرية المخاطر لعقودنا المؤسسية.</p>
+                </div>
+                <div class="enterprise-card p-10">
+                    <span class="en text-blue-500 font-black text-4xl opacity-20">04</span>
+                    <h3 class="text-xl font-black my-6">الكفاءة الأسية</h3>
+                    <p class="text-gray-500 text-sm">سرعة معالجة البيانات والتحويل البيعي تتجاوز القدرات البشرية بمعدل 40 ضعفاً في الساعة الواحدة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ecosystem" class="py-40 bg-white/[0.02]">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row gap-20 items-center">
+                <div class="md:w-1/2">
+                    <span class="section-tag">Global Infrastructure</span>
+                    <h2 class="text-5xl font-black mb-10">انتشار عالمي من مركز واحد</h2>
+                    <p class="text-gray-400 text-lg mb-12">
+                        نحن نربط فروع شركتك في دبي، الرياض، وإسطنبول بنظام عصبي مركزي موحد. لا مزيد من تشتت البيانات، لا مزيد من الأخطاء البشرية.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 text-center">
+                        <div class="p-6 border border-white/5 rounded-xl">
+                            <div class="text-3xl font-black en text-blue-500">+1.2M</div>
+                            <div class="text-[10px] uppercase opacity-50 mt-2">Automated Tasks / Day</div>
+                        </div>
+                        <div class="p-6 border border-white/5 rounded-xl">
+                            <div class="text-3xl font-black en text-blue-500">99.9%</div>
+                            <div class="text-[10px] uppercase opacity-50 mt-2">Operational Uptime</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 glass-card p-4 aspect-square flex items-center justify-center opacity-20 border-dashed border-2">
+                    <i class="fa-solid fa-earth-central-asia text-[200px]"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="security" class="py-40 px-8">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-black mb-20 text-center">الأسئلة المؤسسية والشفافية</h2>
+            <div class="space-y-12">
+                <div class="border-b border-white/5 pb-8">
+                    <h4 class="text-xl font-bold mb-4 text-blue-400">هل النظام متوافق مع خصوصية البيانات العالمية؟</h4>
+                    <p class="text-gray-500">نعم، جميع أنظمة Habbuşalpha تعمل وفق بروتوكولات تشفير SOC2 و GDPR لضمان سرية معلوماتكم المؤسسية.</p>
+                </div>
+                <div class="border-b border-white/5 pb-8">
+                    <h4 class="text-xl font-bold mb-4 text-blue-400">كيف يتم ضمان الاستمرارية في حال حدوث تغييرات في السوق؟</h4>
+                    <p class="text-gray-500">نظامنا يمتلك "تعلم ذاتي" يقوم بتحديث استراتيجيات المبيعات والمحتوى تلقائياً بناءً على تقلبات السوق العالمية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-60 px-8 text-center hero-gradient border-t border-white/5">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-6xl md:text-[120px] font-black mb-16 leading-none">مستقبلك يبدأ بقرار استراتيجي واحد.</h2>
+            <div class="flex flex-col items-center">
+                <a href="https://wa.me/905016640020" class="btn-corporate px-24 py-8 text-3xl mb-12">اتصال مباشر بالمقر الرئيسي</a>
+                <div class="flex gap-12 opacity-30 en text-xs font-black uppercase tracking-[0.4em]">
+                    <span>Dubai Office</span>
+                    <span>Riyadh Office</span>
+                    <span>Maraş HQ</span>
+                </div>
+                <p class="mt-20 text-blue-500 font-black en">+90 501 664 00 20</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 px-12 flex flex-col md:flex-row justify-between items-center text-[8px] en tracking-[0.8em] uppercase opacity-30">
+        <div>&copy; 2026 Habbuşalpha Global Systems. All Rights Reserved.</div>
+        <div>Cyber Security Verified • ISO 27001</div>
+    </footer>
+
+    <script>
+        const translations = {
+            ar: {
+                heroH: "هندسة النمو <br>بذكاء اصطناعي سيادي",
+                heroP: "نحن لا نصمم برامج؛ نحن نقوم بهيكلة مؤسساتك رقمياً عبر أنظمة 'Alpha-Flow' المستقلة التي تدير المبيعات، العمليات، والتوسع العالمي دون تدخل بشري."
+            },
+            en: {
+                heroH: "Engineering Growth <br>Through Sovereign AI",
+                heroP: "We don't design software; we architect digital enterprises via autonomous 'Alpha-Flow' systems that manage sales, operations, and global scaling."
+            }
+        };
+
+        function changeLang(lang) {
+            const html = document.getElementById('mainHtml');
+            html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            html.setAttribute('lang', lang);
+            document.getElementById('heroH').innerHTML = translations[lang].heroH;
+            document.getElementById('heroP').innerHTML = translations[lang].heroP;
+        }
+    </script>
+</body>
+</html>
